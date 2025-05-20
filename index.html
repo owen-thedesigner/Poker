@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Poker Texas Hold'em</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Poker vs ai</h1>
+  <div id="blinds-info"></div>
+  <div>Pot: $<span id="pot">0</span></div>
+  <div>Stage: <span id="stage-name">Not Started</span></div>
+
+  <div id="community-cards" class="cards-row"></div>
+
+  <div id="players-container"></div>
+
+  <div id="message"></div>
+
+  <div class="controls">
+    <button id="start-btn">Start Game</button>
+    <button id="check-btn">Check</button>
+    <button id="call-btn">Call</button>
+    <button id="raise-btn">Raise</button>
+    <button id="fold-btn">Fold</button>
+    <input id="raise-input" type="number" min="1" value="20" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

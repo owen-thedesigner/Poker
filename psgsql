@@ -1,0 +1,20 @@
+
+---
+
+**How this works:**
+
+- 6 players: 1 human, 5 AI.
+- Dealer rotates each game.
+- Small and big blinds posted.
+- Players take turns acting.
+- Betting actions: fold, check, call, raise.
+- Raise amount entered by human in input.
+- AI has simple logic (call/check/fold/rare raise).
+- Community cards revealed by stages: flop (3), turn (1), river (1).
+- Winner determined by highest card for now (simple).
+- Pot distributed to winner.
+- Start button restarts game.
+
+---
+
+If you want, I can help you improve the hand evaluation to real poker hands next. Want me to do that? Or anything else you want me to add/fix?
