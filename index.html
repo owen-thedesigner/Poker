@@ -16,13 +16,13 @@
   <header class="topbar">
     <a class="brand" href="./" aria-label="Table home"><span class="brand-mark">T</span><span>TABLE<small>POKER ROOM</small></span></a>
     <div class="table-meta"><span class="live-dot"></span> PRIVATE TABLE <span class="meta-divider">/</span> PLAY CHIPS ONLY</div>
-    <button class="icon-button" id="sound-toggle" type="button" aria-pressed="false" title="Toggle sound" aria-label="Turn sound on">♪</button>
+    <div class="topbar-actions"><button class="leave-button" id="leave-btn" type="button">Leave</button><button class="icon-button" id="sound-toggle" type="button" aria-pressed="false" title="Toggle sound" aria-label="Turn sound on">♪</button></div>
   </header>
 
   <main class="app">
     <section class="game-heading">
       <div><p class="eyebrow">NO-LIMIT TEXAS HOLD’EM</p><h1>Find your <em>moment.</em></h1><p class="subheading">A private table. Three opponents. All chips are simulated.</p></div>
-      <div class="table-stats"><div><span>BLINDS</span><strong>10 / 20</strong></div><div><span>PLAYERS</span><strong>4 MAX</strong></div><div><span>MODE</span><strong>CASUAL</strong></div></div>
+      <div class="table-stats"><div><span>BLINDS</span><strong>10 / 20</strong></div><div><span>PLAYERS</span><strong>4 MAX</strong></div><div class="difficulty-stat"><label for="difficulty-select">LEVEL</label><select id="difficulty-select" aria-label="AI difficulty"><option value="beginner">Beginner</option><option value="intermediate" selected>Intermediate</option><option value="pro">Pro</option></select></div></div>
     </section>
 
     <section class="table-shell" aria-label="Poker table">
