@@ -33,7 +33,7 @@
     const shuffled=[...pool].sort(()=>Math.random()-.5);
     let chosen=shuffled.slice(0,3);
     if(chosen.length<3)chosen=[...namePool].sort(()=>Math.random()-.5).slice(0,3);
-    try{localStorage.setItem(NAME_KEY,JSON.stringify([...chosen,...recent].slice(0,18));}catch{}
+    try{localStorage.setItem(NAME_KEY,JSON.stringify([...chosen,...recent].slice(0,18)));}catch{}
     return chosen;
   }
   function makePlayers(){
